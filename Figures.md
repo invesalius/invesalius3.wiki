@@ -1,1 +1,2 @@
-<img src="wiki/figures/screen_1.png"  width="100%" height="100%">
+**Screen**
+<img src="wiki/figures/screen_3.png"  width="50%" height="50%">
