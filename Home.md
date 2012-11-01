@@ -4,4 +4,4 @@ InVesalius is a medical public software which aims to assist diagnosis and surgi
 
 Regarding input, InVesalius imports 2D DICOM (Digital Imaging and Communications in Medicine) files and exports 3D STL (stereolithography) files (among others filetypes), allowing these models physical print through Rapid Prototyping.
 
-<img src="wiki/figures/screen_1.png"  width="800" height="600">
+<img src="wiki/figures/screen_1.png"  width="50%" height="50%">
