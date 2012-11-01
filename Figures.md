@@ -1,5 +1,5 @@
 **Screen**
 
-<img src="wiki/figures/screen_1.png">
+![screen](wiki/figures/screen_1.png)
 
 aaaaaa
