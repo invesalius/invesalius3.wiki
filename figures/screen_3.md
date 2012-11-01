@@ -1,1 +1,1 @@
-![screen1](screen_3.png)
+![screen3](figures/screen_3.png)
