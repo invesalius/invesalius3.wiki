@@ -1,1 +1,1 @@
-![screen1](wiki/figures/screen_1.png)
+![screen3](figures/screen_3.png)
