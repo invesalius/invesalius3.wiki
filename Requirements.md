@@ -6,3 +6,4 @@
 * [Numpy 1.6.1](http://scipy.org/Download)
 * [Scipy 0.9.0](http://scipy.org/Download)
 * [PIL 1.1.7](http://www.pythonware.com/products/pil/)
+* [Nibabel 1.3.0](http://nipy.sourceforge.net/nibabel/)
