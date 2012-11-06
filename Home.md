@@ -10,5 +10,5 @@ Regarding input, InVesalius imports 2D DICOM (Digital Imaging and Communications
 <a href="wiki/screen_2"><img src="wiki/figures/screen_2.png" width="32%" height="32%"></a>
 
 
-<b>[Requirements](wiki/requirements)</b>
+<b>[Requirements](wiki/Requirements)</b>
 
