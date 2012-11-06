@@ -4,4 +4,5 @@
 * [VTK 5.10.1](http://www.vtk.org/VTK/resources/software.html) (Compile with Python wrapper)
 * [GDCM 2.2.1](http://sourceforge.net/projects/gdcm/) (Compile with Python wrapper and using VTK)
 * [Numpy 1.6.1](http://scipy.org/Download)
+* [Scipy 0.9.0](http://scipy.org/Download)
 * [PIL 1.1.7](http://www.pythonware.com/products/pil/)
