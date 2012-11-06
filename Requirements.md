@@ -7,4 +7,4 @@
 * [Scipy 0.9.0](http://scipy.org/Download)
 * [PIL 1.1.7](http://www.pythonware.com/products/pil/)
 * [Nibabel 1.3.0](http://nipy.sourceforge.net/nibabel/)
-* [Conext Aware Smoothing](https://github.com/tfmoraes/context_aware_smoothing)
+* [Context Aware Smoothing](https://github.com/tfmoraes/context_aware_smoothing)
