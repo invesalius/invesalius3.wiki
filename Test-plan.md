@@ -1,5 +1,5 @@
 ### Medical images (DICOM) for test.
-* [cranium01](https://raw.github.com/wiki/invesalius/invesalius3/medical_images/cranium_01.tar.gz)
+* [cranium01](https://raw.github.com/wiki/invesalius/invesalius3/medical_images/cranium_01.tar.gz) - 108 slices 512x512.
 
 ### Sanity test
 1. Open InVesalius.
