@@ -1,1 +1,1 @@
-![InVesalius canvas overlay](figures/overlay.svg)
+![InVesalius canvas overlay](figures/overlay.png)
