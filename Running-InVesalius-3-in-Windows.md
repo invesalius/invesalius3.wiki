@@ -49,7 +49,10 @@
 16) **Cython**
 * Execute `pip install cython`
 
-17) **Compiled InVesalius parts**
+17) **Futures**
+* Execute `pip install futures`
+
+18) **Compiled InVesalius parts**
 
 * Option 1: Install [Microsoft Visual Studio Community 2015](https://www.visualstudio.com/pt-br/downloads/download-visual-studio-vs.aspx) and execute `python setup.py build_ext --inplace` on invesalius3 folder.
 
