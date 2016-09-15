@@ -15,7 +15,7 @@ Install **Swig**, **CMake**, **GCC** and **Cython**. They'll be need to compile 
 	brew install gcc
 	pip install cython
 
-Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil** and **nibabel** using pip:
+Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel** and **futures** using pip:
 
 	pip install numpy
 	pip install scipy
@@ -24,6 +24,8 @@ Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUt
 	pip install pyserial
 	pip install psutil
 	pip install nibabel
+	pip install futures
+
 	
 Now tap the [Homebrew-science](http://brew.sh/homebrew-science/) formulas:
 
