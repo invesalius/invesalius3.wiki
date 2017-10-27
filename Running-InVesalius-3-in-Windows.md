@@ -34,25 +34,28 @@
 11) **PSUtil 4.2.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/psutil-4.2.0-cp27-cp27m-win_amd64.whl
 * Download and execute `pip install psutil-4.2.0-cp27-cp27m-win_amd64.whl`
 
-12) **VTK 6.3.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vtk.zip
+12) **ConfigParser 3.5.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/configparser-3.5.0-py2-none-any.whl
+* Download and execute `pip install configparser-3.5.0-py2-none-any.whl`
+
+13) **VTK 6.3.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vtk.zip
 * Download and unzip on `C:\Python27\Lib\site-packages` and add on `%PYTHONPATH%` variable the value `C:\Python27\Lib\site-packages\vtk\vtk;`
 
-13) **GDCM (trunk)** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/gdcm.zip
+14) **GDCM (trunk)** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/gdcm.zip
 * Download and unzip on `C:\Python27\Lib\site-packages` and add on `%PYTHONPATH%` variable the value `C:\Python27\Lib\site-packages\gdcm;`
 
-14) **CA Smoothing** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/python_ca_smoothing.zip
+15) **CA Smoothing** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/python_ca_smoothing.zip
 * Download and unzip the two files on `C:\Python27\Lib\site-packages`
 
-15) **Visual C++ 2015 Runtime** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vcredist_x64.exe
+16) **Visual C++ 2015 Runtime** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vcredist_x64.exe
 * Download and install
 
-16) **Cython**
+17) **Cython**
 * Execute `pip install cython`
 
-17) **Futures**
+18) **Futures**
 * Execute `pip install futures`
 
-18) **Compiled InVesalius parts**
+19) **Compiled InVesalius parts**
 
 * Option 1: Install Microsoft Visual Studio Community 2015 and execute `python setup.py build_ext --inplace` from Visual Studio x64 Win64 Command Prompt (2015) on invesalius3 folder.
 
