@@ -47,5 +47,5 @@ Clone **InVesalius 3** using git and compile the cython packages used by InVesal
 	
 Now your system is ready to run InVesalius directly from the source code. Just enter in the InVesalius 3 source and run it.
 
-	cd invesalius3/invesalius
-	python2 invesalius.py
+	cd invesalius3
+	python2 app.py
