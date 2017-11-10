@@ -15,7 +15,7 @@ Install **Swig**, **CMake**, **GCC** and **Cython**. They'll be need to compile 
 	brew install gcc
 	pip install cython
 
-Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **futures** and configparser using pip:
+Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **futures** and **configparser** using pip:
 
 	pip install numpy
 	pip install scipy
