@@ -45,3 +45,12 @@ After the segmentation, click on the **create surface** to create a surface:
 InVesalius will create a surface. The surface will be show in the lower-right sub-window. The image bellow shows a surface created by setting the thresholding to **Bone**:
 
 ![Bone surface](figures/generating_stl_from_dicom/bone_surface.png)
+
+
+Now it is possible to export the generated surface to a **STL** file. To do that go to **4. Export data** the click on **Export 3D surface...**:
+
+![Export STL](figures/generating_stl_from_dicom/export_stl.png)
+
+Then save to STL file:
+
+![Save STL](figures/generating_stl_from_dicom/save_stl.png)
