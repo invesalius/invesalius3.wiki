@@ -33,3 +33,7 @@ InVesalius has some thresholding presets (suitable to medical tomography):
 After you select one of those thresholding presets the mask will change according to the thresholding values. The image bellow shows the mask set to **muscle tissue (adult)** preset:
 
 ![muscle preset](figures/generating_stl_from_dicom/muscle_thresholding.png)
+
+You can also set a custom thresholding by **enter the thresholding values** or dragging the thresholding handles:
+
+![custom threshold](figures/generating_stl_from_dicom/custom_threshold.png)
