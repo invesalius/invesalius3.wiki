@@ -37,3 +37,11 @@ After you select one of those thresholding presets the mask will change accordin
 You can also set a custom thresholding by **enter the thresholding values** or dragging the thresholding handles:
 
 ![custom threshold](figures/generating_stl_from_dicom/custom_threshold.png)
+
+After the segmentation, click on the **create surface** to create a surface:
+
+![Create surface](figures/generating_stl_from_dicom/create_surface.png)
+
+InVesalius will create a surface. The surface will be show in the lower-right sub-window. The image bellow shows a surface created by setting the thresholding to **Bone**:
+
+![Bone surface](figures/generating_stl_from_dicom/bone_surface.png)
