@@ -11,3 +11,5 @@ It's possible to use wxPython4. First you need to install it:
 Then export `$PYTHONPATH` env variable to use wxpython4:
 
 `export PYTHONPATH=/usr/lib/python2.7/dist-packages/wxPython-4.0.1-py2.7-linux-amd64.egg`
+
+3) Run InVesalius: python app.py
