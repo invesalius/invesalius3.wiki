@@ -1,39 +1,34 @@
-This guide is based on **El capitain**. This first step is the installation of **homebrew**. Access the homebrew site to know how to [install it](http://brew.sh/).
+This guide is based on **High Sierra**. This first step is the installation of **homebrew**. Access the homebrew site to know how to [install it](http://brew.sh/).
 
-We recommend to install the python from brew:
+We recommend to install the python3 from brew:
 
-	brew install python
+	brew install python3
 	
 Install **wxPython**:
 
-	brew install wxpython
+	pip3 install wxpython
 	
 Install **Swig**, **CMake**, **GCC** and **Cython**. They'll be need to compile other libraries:
 
 	brew install swig
 	brew install cmake
 	brew install gcc
-	pip install cython
+	pip3 install cython
 
-Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **futures** and **configparser** using pip:
+Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel** and **configparser** using pip:
 
-	pip install numpy
-	pip install scipy
-	pip install scikit-image
-	pip install Pillow
-	pip install pyserial
-	pip install psutil
-	pip install nibabel
-	pip install futures
-	pip install configparser
-	
-Now tap the [Homebrew-science](http://brew.sh/homebrew-science/) formulas:
-
-	brew tap homebrew/science
+	pip3 install numpy
+	pip3 install scipy
+	pip3 install scikit-image
+	pip3 install Pillow
+	pip3 install pyserial
+	pip3 install psutil
+	pip3 install nibabel
+	pip3 install configparser
 	
 Install **VTK** and **GDCM**:
 
-	brew install vtk --c++11
+	brew install vtk --without-python@2 --with-python3
 	brew install gdcm --with-python --with-vtk
 	
 Clone **InVesalius 3** using git and compile the cython packages used by InVesalius:
@@ -43,9 +38,9 @@ Clone **InVesalius 3** using git and compile the cython packages used by InVesal
 	export CC=/usr/local/bin/gcc
 	export CXX=/usr/local/bin/g++
 	export CPP=/usr/local/bin/cpp
-	python2 setup.py build_ext --inplace # Using gcc to compile because of lack of openmp in clang.
+	python3 setup.py build_ext --inplace # Using gcc to compile because of lack of openmp in clang.
 	
 Now your system is ready to run InVesalius directly from the source code. Just enter in the InVesalius 3 source and run it.
 
 	cd invesalius3
-	python2 app.py
+	python3 app.py
