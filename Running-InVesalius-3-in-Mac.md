@@ -29,7 +29,7 @@ Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUt
 Install **VTK** and **GDCM**:
 
 	brew install vtk --without-python@2 --with-python3
-	brew install gdcm --with-python --with-vtk
+	brew install --with-python https://gist.githubusercontent.com/tfmoraes/a2ac6207af03f89e94b93cd521012c95/raw/6f749845c1f84ba5bc54ed950bb82d3db17d8997/gdcm.rb
 	
 Clone **InVesalius 3** using git and compile the cython packages used by InVesalius:
 
