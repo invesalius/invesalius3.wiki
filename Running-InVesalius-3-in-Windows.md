@@ -29,7 +29,7 @@ Some algorithms of InVesalius are written in Cython for performance. It's needed
 
 `pip install cython`
 
-Open the command prompt of you Visual Studio and go to the InVesalius source, them compile using this command:
+Open the command prompt of you Visual Studio and go to the InVesalius source, then compile using this command:
 
 `python setup.py build_ext --inplace`
 
