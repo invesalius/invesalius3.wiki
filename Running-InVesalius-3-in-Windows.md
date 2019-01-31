@@ -1,65 +1,38 @@
-#### Windows 64 bits (tested on Windows 7)
+# Windows (tested on Windows 10 64 bits)
 
-1) **Python 2.7.8** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/python-2.7.8.amd64.msi
+## Prerequisites
+- Python3 (We are using the version 3.7).
+- Visual Studio (We are using the 2017 community edition).
+- Download InVesalius source code.
 
-* Create a system variable named `%PYTHONPATH%` with values: `C:\Python27;C:\Python27\Lib;C:\Python27\Lib\site-packages;C:\Python27\Scripts;`
-* Insert into `Path` varibale the value `%PYTHONPATH%`
+## Python libs
 
-2) **wxPython 3.0.2** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/wxPython3.0-win64-3.0.2.0-py27.exe
+Install **WXPython**, **numpy**, **scipy**, **scikit-image**, **H5Py**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel** and **configparser** using pip:
 
-3) **PIP** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/get-pip.py
-* Download the script and execute `python get-pip.py` 
+`pip install wxpython numpy scipy scikit-image h5py pillow pyserial psutil nibabel configparser`
 
-4) **Numpy 1.11.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/numpy-1.11.0+mkl-cp27-cp27m-win_amd64.whl
-* Download and execute `pip install numpy-1.11.0+mkl-cp27-cp27m-win_amd64.whl`
+It's also needed to install VTK and GDCM. It's possible to install the wheel files we are providing, but they will only work with Python3.7 to Windows 10 64 bits. If you are using other version of Python and/or Windows, you will need to compile VTK and GDCM by yourself. The link to download the wheel files are:
 
-5) **Scipy 0.17.1** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/scipy-0.17.1-cp27-cp27m-win_amd64.whl
-* Download and execute `pip install scipy-0.17.1-cp27-cp27m-win_amd64.whl`
+https://github.com/invesalius/invesalius3/releases/download/v3.1.99992/gdcm-2.8.8-cp37-cp37m-win_amd64.whl
 
-6) **Pillow (new Python Image Library)** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/Pillow-3.2.0-cp27-cp27m-win_amd64.whl
-* Download and execute `pip install Pillow-3.2.0-cp27-cp27m-win_amd64.whl`
+https://github.com/invesalius/invesalius3/releases/download/v3.1.99992/vtk-8.1.2-cp37-cp37m-win_amd64.whl
 
-7) **Matplotlib 1.5.1** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/matplotlib-1.5.1-cp27-none-win_amd64.whl
-* Download and execute `pip install matplotlib-1.5.1-cp27-none-win_amd64.whl`
+After downloading the wheel file, using command line enter in the folder with the wheel files and install them using pip:
 
-8) **Scikit Image 0.12.3** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/scikit_image-0.12.3-cp27-cp27m-win_amd64.whl 
-* Download and execute `pip install scikit_image-0.12.3-cp27-cp27m-win_amd64.whl`
+`pip install gdcm-2.8.8-cp37-cp37m-win_amd64.whl`
 
-9) **Nibabel 2.0.2** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/nibabel-2.0.2-py2.py3-none-any.whl
-* Download and execute `pip install nibabel-2.0.2-py2.py3-none-any.whl`
+`pip install vtk-8.1.2-cp37-cp37m-win_amd64.whl`
 
-10) **PySerial 3.0.1** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/pyserial-3.0.1-py2.py3-none-any.whl
-* Download and execute `pip install pyserial-3.0.1-py2.py3-none-any.whl`
+## Compiling InVesalius
 
-11) **PSUtil 4.2.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/psutil-4.2.0-cp27-cp27m-win_amd64.whl
-* Download and execute `pip install psutil-4.2.0-cp27-cp27m-win_amd64.whl`
+Some algorithms of InVesalius are written in Cython for performance. It's needed to compile them. First, you need to install cython:
 
-12) **ConfigParser 3.5.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/configparser-3.5.0-py2-none-any.whl
-* Download and execute `pip install configparser-3.5.0-py2-none-any.whl`
+`pip install cython`
 
-13) **VTK 6.3.0** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vtk.zip
-* Download and unzip on `C:\Python27\Lib\site-packages` and add on `%PYTHONPATH%` variable the value `C:\Python27\Lib\site-packages\vtk\vtk;`
+Open the command prompt of you Visual Studio and go to the InVesalius source, them compile using this command:
 
-14) **GDCM (trunk)** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/gdcm.zip
-* Download and unzip on `C:\Python27\Lib\site-packages` and add on `%PYTHONPATH%` variable the value `C:\Python27\Lib\site-packages\gdcm;`
+`python setup.py build_ext --inplace`
 
-15) **CA Smoothing** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/python_ca_smoothing.zip
-* Download and unzip the two files on `C:\Python27\Lib\site-packages`
+## Running InVesalius:
 
-16) **Visual C++ 2015 Runtime** - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/vcredist_x64.exe
-* Download and install
-
-17) **Cython**
-* Execute `pip install cython`
-
-18) **Futures**
-* Execute `pip install futures`
-
-19) **Compiled InVesalius parts**
-
-* Option 1: Install Microsoft Visual Studio Community 2015 and execute `python setup.py build_ext --inplace` from Visual Studio x64 Win64 Command Prompt (2015) on invesalius3 folder.
-
-* Option 2: Download pre-compiled parts and unzip on `invesalius3/invesalius/data` - ftp://ftp.cti.gov.br/pub/dt3d/invesalius/files/dev/win64/invesalius-compiled_parts.zip
-
-
-Special thank's to Christoph Gohlke, Laboratory for Fluorescence Dynamics, University of California, Irvine for providing the pre-compiled of various [python packages for Windows 64 bits](http://www.lfd.uci.edu/~gohlke/pythonlibs/)
+Inside InVesalius source code run `python app.py` to run InVesalius.
