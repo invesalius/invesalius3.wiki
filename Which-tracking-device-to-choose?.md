@@ -34,7 +34,4 @@ The characteristics herein presented are for the use of navigated transcranial m
 
 We recommend you to check our recent [research paper](https://doi.org/10.1016/j.jneumeth.2018.08.023) on the development and characterization of the InVesalius Navigator combined with different tracking devices for neuronavigation.
 
-Finally, if you have any further questions, do not hesitate to contact us. We will be happy to help. [Here is a contact form.](https://www.cti.gov.br/en/invesalius/contact)
-
-If you have further question, or need assitance
-
+Finally, if you have any further questions, do not hesitate to contact us, we will be happy to help you. [Here is a contact form.](https://www.cti.gov.br/en/invesalius/contact)
