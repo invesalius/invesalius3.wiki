@@ -15,7 +15,7 @@ Install **Swig**, **CMake**, **GCC** and **Cython**. They'll be need to compile 
 	brew install gcc
 	pip3 install cython
 
-Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel** and **configparser** using pip:
+Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser** and **H5py** using pip:
 
 	pip3 install numpy
 	pip3 install scipy
@@ -25,11 +25,12 @@ Install **numpy**, **scipy**, **scikit-image**, **Pillow**, **Pyserial**, **PSUt
 	pip3 install psutil
 	pip3 install nibabel
 	pip3 install configparser
+	pip3 install h5py
 	
 Install **VTK** and **GDCM**:
 
-	brew install vtk --without-python@2 --with-python
-	brew install --with-python https://gist.githubusercontent.com/tfmoraes/a2ac6207af03f89e94b93cd521012c95/raw/6f749845c1f84ba5bc54ed950bb82d3db17d8997/gdcm.rb
+	brew install vtk
+	brew install --build-from-source https://gist.githubusercontent.com/tfmoraes/468cff2d4da70c27bc14fcdcd30de1f7/raw/26bbe2c987ab42bc3eafbbe5cbbabb8c1055d441/gdcm.rb
 	
 Clone **InVesalius 3** using git and compile the cython packages used by InVesalius:
 
