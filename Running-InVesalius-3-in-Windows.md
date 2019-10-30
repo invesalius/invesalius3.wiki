@@ -23,6 +23,12 @@ After downloading the wheel file, using command line enter in the folder with th
 
 `pip install vtk-8.1.2-cp37-cp37m-win_amd64.whl`
 
+When using for neuronavigation, also download and install the library below for communication with Polaris tracking devices.
+
+https://github.com/invesalius/invesalius3/releases/download/v3.1.99994/pypolaris-0.0.1-py3-none-win_amd64.whl
+
+`pip install pypolaris-0.0.1-py3-none-win_amd64.whl`
+
 ## Compiling InVesalius
 
 Some algorithms of InVesalius are written in Cython for performance. It's needed to compile them. First, you need to install cython:
