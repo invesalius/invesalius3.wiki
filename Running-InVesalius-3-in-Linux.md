@@ -1,6 +1,6 @@
 ## Install Dependencies
 
-### Debian and Ubuntu (Tested in Ubuntu 18.04 and 19.10)
+### Debian and Ubuntu (Tested in Ubuntu 19.04 and 19.10)
 
 `sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio` 
 
