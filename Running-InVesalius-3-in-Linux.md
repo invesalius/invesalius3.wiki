@@ -1,8 +1,8 @@
 ## Install Dependencies
 
-### Debian and Ubuntu (Tested in Ubuntu 19.04 and 19.10)
+### Debian and Ubuntu (Tested in Ubuntu 19.10 and 20.04)
 
-`sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio` 
+`sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio python3-keras` 
 
 ### Fedora (Tested in Fedora 31)
 
@@ -11,6 +11,10 @@
 Unfortunately, Fedora doesn't have **python3-imageio** package. But it's possible to install it using **pip**:
 
 `pip3 install --user imageio`
+
+Ubuntu and Fedora don't have PlaidML in their repositories, so install it using **pip**:
+
+`pip3 install --user plaidml-keras`
 
 ## Build the Cython modules
 
