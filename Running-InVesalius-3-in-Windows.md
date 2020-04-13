@@ -7,9 +7,9 @@
 
 ## Python libs
 
-Install **WXPython**, **numpy**, **scipy**, **scikit-image**, **ImageIO**, **H5Py**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser** and **plaidml** using pip:
+Install **WXPython**, **numpy**, **scipy**, **scikit-image**, **ImageIO**, **H5Py**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **PyPubsub** and **plaidml** using pip:
 
-`pip install wxpython numpy scipy scikit-image imageio h5py pillow pyserial psutil nibabel configparser plaidml-keras`
+`pip install wxpython numpy scipy scikit-image imageio h5py pillow pyserial psutil nibabel configparser PyPubsub plaidml-keras`
 
 It's also needed to install VTK and GDCM. It's possible to install the wheel files we are providing, but they will only work with Python3.7 to Windows 10 64 bits. If you are using other version of Python and/or Windows, you will need to compile VTK and GDCM by yourself. The link to download the wheel files are:
 
