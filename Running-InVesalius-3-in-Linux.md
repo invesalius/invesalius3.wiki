@@ -1,8 +1,8 @@
 ## Install Dependencies
 
-### Debian and Ubuntu (Tested in Ubuntu 19.10 and 20.04)
+### Debian and Ubuntu (Tested in Ubuntu 20.04)
 
-`sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio python3-keras` 
+`sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio python3-keras python3-pubsub` 
 
 ### Fedora (Tested in Fedora 31)
 
