@@ -9,9 +9,9 @@ Install **OpenMP** and **Cython**. They'll be needed to compile other libraries:
 	brew install libomp
 	pip3 install cython
 	
-Install **wxpython**, **numpy**, **scipy**, **imageio**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **H5py** and **plaidml** using pip:
+Install **wxpython**, **numpy**, **scipy**, **imageio**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **H5py**, **PyPubsub** and **plaidml** using pip:
 
-	pip3 install wxpython numpy scipy imageio scikit-image Pillow pyserial psutil nibabel configparser h5py plaidml-keras
+	pip3 install wxpython numpy scipy imageio scikit-image Pillow pyserial psutil nibabel configparser h5py PyPubsub plaidml-keras
 	
 Install **VTK** and **GDCM**:
 
