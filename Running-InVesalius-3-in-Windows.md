@@ -23,11 +23,9 @@ After downloading the wheel file, using command line enter in the folder with th
 
 `pip install vtk-8.1.2-cp37-cp37m-win_amd64.whl`
 
-When using for neuronavigation, also download and install the library below for communication with Polaris tracking devices.
+When using the neuronavigation with Polaris tracking devices, install the PyPolaris library.
 
-https://github.com/invesalius/invesalius3/releases/download/v3.1.99994/pypolaris-0.0.1-py3-none-win_amd64.whl
-
-`pip install pypolaris-0.0.1-py3-none-win_amd64.whl`
+`pip install https://github.com/invesalius/invesalius3/releases/download/v3.1.99994/pypolaris-0.0.1-py3-none-win_amd64.whl`
 
 To take advantage of the real-time tractography computation during neuronavigation, the package [Trekker](https://dmritrekker.github.io/) is required. The following command downloads and install the pre-generated wheel for Python 3.7:
 
