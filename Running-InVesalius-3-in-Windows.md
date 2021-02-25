@@ -29,6 +29,10 @@ https://github.com/invesalius/invesalius3/releases/download/v3.1.99994/pypolaris
 
 `pip install pypolaris-0.0.1-py3-none-win_amd64.whl`
 
+To take advantage of the real-time tractography computation during neuronavigation, the package [Trekker](https://dmritrekker.github.io/) is required. The following command downloads and install the pre-generated wheel for Python 3.7:
+
+`pip install https://github.com/dmritrekker/trekker/raw/master/binaries/Trekker-0.7-cp37-cp37m-win_amd64.whl`
+
 ## Compiling InVesalius
 
 Some algorithms of InVesalius are written in Cython for performance. It's needed to compile them. First, you need to install cython:
