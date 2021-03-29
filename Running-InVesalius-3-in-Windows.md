@@ -2,8 +2,16 @@
 
 ## Prerequisites
 - Python3 (We are using the version 3.7).
-- Visual Studio (We are using the 2017 community edition).
+- Visual Studio (We are using the 2019 community edition).
+  - It's possible to install using [chocolatey](https://chocolatey.org/):
+     ```shell
+      choco install -y visualstudio2019buildtools
+      choco install -y visualstudio2019-workload-vctools
+     ```
 - Download InVesalius source code.
+   ```shell
+   git clone https://github.com/invesalius/invesalius3.git
+   ```
 
 ## Python libs
 
