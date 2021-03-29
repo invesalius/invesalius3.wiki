@@ -1,30 +1,38 @@
 This guide is based on **High Sierra**. This first step is the installation of **homebrew**. Access the homebrew site to know how to [install it](http://brew.sh/).
 
-We recommend to install the python3 from brew:
+We recommend to install the python3 from brew, also install **OpenMP** (we use it):
 
-	brew install python3
+```
+brew install python3 libomp
+```
 
-Install **OpenMP** and **Cython**. They'll be needed to compile other libraries:
+Clone **InVesalius 3** using git:
 
-	brew install libomp
-	pip3 install cython
+```
+git clone https://github.com/invesalius/invesalius3.git
+```
+
+To run the following command your shell must be inside the `InVesalius` folder:
+
+```
+cd invesalius3
+```
 	
-Install **wxpython**, **numpy**, **scipy**, **imageio**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **H5py**, **PyPubsub** and **plaidml** using pip:
+Install InVesalius main dependencies **wxpython**, **numpy**, **scipy**, **VTK**, **GDCM**, **imageio**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **H5py**, **PyPubsub** and **plaidml** using pip:
 
-	pip3 install wxpython numpy scipy imageio scikit-image Pillow pyserial psutil nibabel configparser h5py PyPubsub plaidml-keras
-	
-Install **VTK** and **GDCM**:
+```shell
+pip3 install -r requirements.txt
+```
 
-	brew install vtk
-	brew install gdcm
+Compile the cython packages used by InVesalius:
 
-Clone **InVesalius 3** using git and compile the cython packages used by InVesalius:
+```shell
+python3 setup.py build_ext --inplace
+```
 
-	git clone https://github.com/invesalius/invesalius3.git
-	cd invesalius3
-	python3 setup.py build_ext --inplace
 	
 Now your system is ready to run InVesalius directly from the source code. Just enter in the InVesalius 3 source and run it.
 
-	cd invesalius3
-	python3 app.py
+```
+python3 app.py
+```
