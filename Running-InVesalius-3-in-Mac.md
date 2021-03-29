@@ -12,7 +12,7 @@ Clone **InVesalius 3** using git:
 git clone https://github.com/invesalius/invesalius3.git
 ```
 
-To run the following command your shell must be inside the `InVesalius` folder:
+To run the following commands your shell must be inside the `InVesalius` folder:
 
 ```
 cd invesalius3
