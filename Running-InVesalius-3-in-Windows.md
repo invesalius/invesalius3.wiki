@@ -21,10 +21,10 @@ Install InVesalius main dependencies (**WXPython**, **numpy**, **scipy**, **scik
 pip install -r requirements.txt
 ```
 
-When using the neuronavigation with Polaris tracking devices, install the PyPolaris library.
+If you pretend to use neuronavigation install the wrappers to the tracking devices:
 
 ```shell
-pip install https://github.com/invesalius/invesalius3/releases/download/v3.1.99994/pypolaris-0.0.1-py3-none-win_amd64.whl
+pip install pyclaron polhemusFT polhemus pypolaris
 ```
 
 To take advantage of the real-time tractography computation during neuronavigation, the package [Trekker](https://dmritrekker.github.io/) is required. The following command downloads and install the pre-generated wheel for Python 3.7:
