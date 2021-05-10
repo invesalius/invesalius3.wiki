@@ -9,8 +9,8 @@
       choco install -y visualstudio2019-workload-vctools
      ```
 - Download InVesalius source code.
-   ```shell
-   git clone https://github.com/invesalius/invesalius3.git
+   ```bash
+   git clone --recurse-submodules https://github.com/invesalius/invesalius3
    ```
 
 ## Python libs
