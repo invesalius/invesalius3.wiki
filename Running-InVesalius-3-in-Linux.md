@@ -1,3 +1,9 @@
+Use this command to get InVesalius source code from GitHub:
+
+```bash
+git clone --recurse-submodules https://github.com/invesalius/invesalius3
+```
+
 ## Install Dependencies
 
 ### Debian and Ubuntu (Tested in Ubuntu 20.04)
