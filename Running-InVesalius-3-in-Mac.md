@@ -8,8 +8,8 @@ brew install python3 libomp
 
 Clone **InVesalius 3** using git:
 
-```
-git clone https://github.com/invesalius/invesalius3.git
+```bash
+git clone --recurse-submodules https://github.com/invesalius/invesalius3
 ```
 
 To run the following commands your shell must be inside the `InVesalius` folder:
