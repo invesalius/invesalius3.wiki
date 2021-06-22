@@ -6,7 +6,76 @@ git clone --recurse-submodules https://github.com/invesalius/invesalius3
 
 ## Install Dependencies
 
-### Debian and Ubuntu (Tested in Ubuntu 20.04)
+### Using PIP packages (recommended)
+
+First you have to install some system packages to compile wxPython and H5py:
+
+* Fedora (tested on Fedora 34)
+```bash
+dnf -y install \
+    gcc-c++ \
+    python3-devel \
+    freeglut-devel \
+    gstreamer1-devel \
+    gstreamer1-plugins-base-devel \
+    gtk3-devel \
+    libjpeg-turbo-devel \
+    libnotify-devel \
+    libpng-devel \
+    libSM-devel \
+    libtiff-devel \
+    libXtst-devel \
+    SDL-devel \
+    webkit2gtk3-devel \
+    which \
+    hdf5-devel
+```
+* Ubuntu (tested on Ubuntu 20.10)
+```bash
+sudo apt install -y \
+    freeglut3 \
+    freeglut3-dev \
+    libgl1-mesa-dev \
+    libglu1-mesa-dev \
+    libgstreamer-plugins-base1.0-dev \
+    libgtk-3-dev \
+    libjpeg-dev \
+    libnotify-dev \
+    libsdl2-dev \
+    libsm-dev \
+    libtiff-dev \
+    libwebkit2gtk-4.0-dev \
+    libxtst-dev \
+    python3-dev \
+    libhdf5-dev
+```
+
+* Arch
+
+```bash
+sudo pacman -syu \
+    wxgtk3 \
+    glu \
+    mesa \
+    webkit2gtk
+```
+
+It's recommend to create a virtualenv:
+
+```bash
+# Go to InVesalius folder
+cd invesalius3
+# Create my_env enviroment
+python3 -m venv my_env
+# Activate it every time you want to run InVesalius
+source my_env/bin/activate
+```
+
+
+
+### Using system packages
+
+#### Debian and Ubuntu (Tested in Ubuntu 20.04)
 
 `sudo apt install python3-wxgtk4.0 python3-numpy python3-scipy python3-pil python3-matplotlib python3-skimage python3-nibabel python3-serial python3-psutil python3-vtk7 python3-vtkgdcm python3-gdcm cython3 python3-h5py python3-imageio python3-keras python3-pubsub` 
 
@@ -14,7 +83,7 @@ Ubuntu don't have PlaidML in their repositories, so install it using **pip**:
 
 `pip3 install --user plaidml-keras`
 
-### Fedora (Tested in Fedora 32)
+#### Fedora (Tested in Fedora 32)
 
 `sudo dnf install gcc gcc-g++ python3-wxpython4 python3-numpy python3-scipy python3-matplotlib python3-scikit-image python3-nibabel python3-pyserial python3-psutil python3-vtk python3-gdcm python3-Cython python3-h5py python3-pypubsub`
 
@@ -26,7 +95,7 @@ Fedora don't have PlaidML in their repositories, so install it using **pip**:
 
 `pip3 install --user plaidml-keras`
 
-### Arch Linux
+#### Arch Linux
 
 `sudo pacman -S cython python-pip python-numpy python-scipy python-scikit-learn python-wxpython python-pyserial python-psutil python-h5py python-pypubsub python-mpi4py python-matplotlib vtk clinfo opencl-headers gdal glew hdf5 jsoncpp netcdf pdal pugixml proj`
 
