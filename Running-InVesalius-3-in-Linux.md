@@ -4,9 +4,9 @@ Use this command to get InVesalius source code from GitHub:
 git clone --recurse-submodules https://github.com/invesalius/invesalius3
 ```
 
-## Install Dependencies
+## 1. Install Dependencies
 
-### Using PIP packages (recommended)
+### 1.1 Using PIP packages (recommended)
 
 First you have to install some system packages to compile wxPython and H5py:
 
@@ -75,7 +75,7 @@ source my_env/bin/activate
 
 
 
-### Using system packages
+### 1.2 Using system packages
 
 #### Debian and Ubuntu (Tested in Ubuntu 20.04)
 
@@ -105,11 +105,11 @@ You have to install some packages from AUR, I'm using Pikaur to install them:
 
 `pikaur -S --noconfirm gdcm python-nibabel python-scikit-image python-imageio python-plaidml python-plaidml-keras`
 
-## Build the Cython modules
+## 2. Build the Cython modules
 
 Enter on invesalius3 folder and execute: `python3 setup.py build_ext --inplace`
 
-## Running InVesalius ##
+## 3. Running InVesalius ##
 
 To make InVesalius run just enter in the invesalius folder then:
 
