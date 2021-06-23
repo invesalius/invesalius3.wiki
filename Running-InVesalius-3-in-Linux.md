@@ -30,7 +30,7 @@ dnf -y install \
     which \
     hdf5-devel
 ```
-* Ubuntu (tested on Ubuntu 20.10)
+* Ubuntu (tested on Ubuntu 20.10 and 21.04)
 ```bash
 sudo apt install -y \
     freeglut3 \
@@ -47,7 +47,9 @@ sudo apt install -y \
     libwebkit2gtk-4.0-dev \
     libxtst-dev \
     python3-dev \
-    libhdf5-dev
+    libhdf5-dev \
+    build-essential \
+    python3-venv
 ```
 
 * Arch
