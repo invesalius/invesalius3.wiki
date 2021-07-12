@@ -12,7 +12,7 @@ First you have to install some system packages to compile wxPython and H5py:
 
 * Fedora (tested on Fedora 34)
 ```bash
-dnf -y install \
+sudo dnf -y install \
     gcc-c++ \
     python3-devel \
     freeglut-devel \
