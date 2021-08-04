@@ -1,3 +1,49 @@
+# From Packages
+
+## Debian and Ubuntu
+
+InVesalius is already packaged and is in the main repos from Debian and Ubuntu. Install it using this command:
+
+```shell
+sudo apt install invesalius
+```
+
+If you want the most updated packages there is also a [PPA](https://launchpad.net/~tfmoraes/+archive/ubuntu/invesalius) to Ubuntu:
+
+```shell
+sudo add-apt-repository ppa:tfmoraes/invesalius
+sudo apt-get update
+sudo apt install invesalius
+```
+
+After the installation InVesalius will appear in your system menu. You can also run it from command line:
+
+```shell
+invesalius3
+```
+
+## Other distros
+
+InVesalius is packaged as [Flatpak](https://flathub.org/apps/details/br.gov.cti.invesalius). First you need to add the Flathub repo:
+
+```shell
+flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+```
+
+Then install InVesalius:
+
+```shell
+flatpak install flathub br.gov.cti.invesalius
+```
+
+After the installation InVesalius will appear in your system menu. You can also run it from command line:
+
+```shell
+flatpak run br.gov.cti.invesalius
+```
+
+# From Source code
+
 Use this command to get InVesalius source code from GitHub:
 
 ```bash
