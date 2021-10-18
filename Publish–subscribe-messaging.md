@@ -2,6 +2,7 @@ Internally, InVesalius uses publish–subscribe messaging pattern for much of th
 
 A message consists of a topic and any number of optional key–value pairs. An example message:
 
+```
 Topic: Add marker
 Content:
 
@@ -9,6 +10,7 @@ ball_id: 0
 size: 2
 colour: [1.0, 1.0, 0.0]
 coord: [10.0, 20.0, 30.0]
+```
 
 In InVesalius code, sending this message would be done as follows:
 
