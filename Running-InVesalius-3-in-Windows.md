@@ -29,7 +29,7 @@ pip install -r requirements.txt
 3. If you are going to use the neuronavigation features install the wrappers to the tracking devices:
 
 ```shell
-pip install pyclaron polhemusFT polhemus pypolaris
+pip install pyclaron polhemusFT polhemus pypolaris pypolarisP4
 ```
 
 4. **Optional:** To take advantage of the real-time tractography computation during neuronavigation, the package [Trekker](https://dmritrekker.github.io/) is required. The following command downloads and install the pre-generated wheel for Python 3.7:
