@@ -35,7 +35,7 @@ pip install pyclaron polhemusFT polhemus pypolaris pypolarisP4
 4. **Optional:** To take advantage of the real-time tractography computation during neuronavigation, the package [Trekker](https://dmritrekker.github.io/) is required. The following command downloads and install the pre-generated wheel for Python 3.7:
 
 ```shell
-pip install https://github.com/dmritrekker/trekker/raw/master/binaries/Trekker-0.7-cp37-cp37m-win_amd64.whl
+pip install https://github.com/dmritrekker/trekker/raw/master/binaries/Trekker-0.9-cp38-cp38-win_amd64.whl
 ```
 
 ### Anaconda installation
