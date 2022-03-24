@@ -18,7 +18,7 @@ The packages required by InVesalius can be installed either through a Python sys
 
 ### Python system installation
 
-1. Download and install Python 3.7 from the [Python website](https://www.python.org/downloads/).
+1. Download and install Python 3.8 from the [Python website](https://www.python.org/downloads/).
 
 2. Install InVesalius main dependencies (**WXPython**, **numpy**, **scipy**, **scikit-image**, **ImageIO**, **H5Py**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **PyPubsub**, **plaidml** and **Cython**) using pip:
 
