@@ -117,6 +117,7 @@ cd invesalius3
 python3 -m venv my_env
 # Activate it every time you want to run InVesalius
 source my_env/bin/activate
+pip install -r requirements.txt
 ```
 
 
