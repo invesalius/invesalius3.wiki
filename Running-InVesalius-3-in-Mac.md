@@ -50,3 +50,17 @@ Now your system is ready to run InVesalius directly from the source code. Just e
 ```
 python3 app.py
 ```
+
+If you have this error:
+
+```
+This program needs access to the screen. Please run with a
+Framework build of python, and only when you are logged in
+on the main display of your Mac.
+```
+
+Run InVesalius using this command:
+
+```
+pythonw app.py
+```
