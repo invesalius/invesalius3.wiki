@@ -38,6 +38,14 @@ pip3 install -r requirements.txt
 pip3 install -r requirements_m1.txt
 ```
 
+If you are using Mac with Apple silicon you need to export some environment variable before the next step:
+
+```
+export CFLAGS="-I/opt/homebrew/opt/libomp/include"
+export CPPFLAGS="-I/opt/homebrew/opt/libomp/include"
+export LDFLAGS="-L/opt/homebrew/opt/libomp/lib"
+```
+
 Compile the cython packages used by InVesalius:
 
 ```shell
