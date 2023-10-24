@@ -26,16 +26,8 @@ cd invesalius3
 	
 Install InVesalius main dependencies **wxpython**, **numpy**, **scipy**, **VTK**, **GDCM**, **imageio**, **scikit-image**, **Pillow**, **Pyserial**, **PSUtil**, **nibabel**, **configparser**, **H5py**, **PyPubsub** and **plaidml** using pip:
 
-1. If using Mac with Intel:
-
 ```shell
 pip3 install -r requirements.txt
-```
-
-2. If using Mac with Apple silicon:
-
-```
-pip3 install -r requirements_m1.txt
 ```
 
 If you are using Mac with Apple silicon you need to export some environment variable before the next step:
