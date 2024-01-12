@@ -30,7 +30,7 @@ InVesalius 3 project file is a `tar` file or `tar.gz` if compressed with `.inv3`
 * **surfaces** (dictionary): it's a dictionary where the keys is the surface index and value is the `plist` with the surface information
 * **annotations** (dictionary): currently this is not used.
 
-The masks `plist` file contains these informations:
+The mask `plist` file contains these informations:
 
 * **index** (integer): mask index inside the project
 * **name** (string): mask name
@@ -42,6 +42,18 @@ The masks `plist` file contains these informations:
 * **opacity** (float): mask opacity. For default it's 0.4
 * **threshold_range** (array 2 integer): indicates the threshold used in this mask
 * **visible** (bool): indicates if the mask is visible. Only one mask can be visible
+
+The surface `plist` file contains these informations:
+
+* **index**(integer): surface index inside the project
+* **name** (string): surface name
+* **colour**(array 3 floats): surface RGB color where each value ranges from  0.0 to 1.0
+* **area** (float): surface area
+* **volume** (float): surface volume
+* **polydata** (string): file name in VTP format (VTK polydata).
+* **transparency** (float): surface transparency
+* **visible** (bool): indicates if the surface is visible
+
 
 
 ## Sample
