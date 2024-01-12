@@ -1,3 +1,37 @@
+# InVesalius 3 Project file format
+
+## Specification
+
+InVesalius 3 project file is a `tar` file or `tar.gz` if compressed with `.inv3` extension. Inside the `.inv3` there is a folder (this folder can have any name). Inside this folder there is the `main.plist` file with the project informations. It's a [XML Plist file](https://code.google.com/archive/p/networkpx/wikis/PlistSpec.wiki). This is a dictionary like with this informations:
+
+* **format_version** (string): format version, the current version is 1.1
+* **invesalius_version** (string): version of the invesalius used to save the file
+* **date** (string): date and time when the file was save in ISO format
+* **compress** (bool): indicates if the file was compressed or not
+* **name** (string): patient name
+* **modality** (string): image modality, can be MR or CT
+* **orientation** (integer): image orientation where:
+    * AXIAL = 1
+    * CORONAL = 2
+    * SAGITAL = 3
+
+* **window_level** (float): window center used in the visualization. See https://kevalnagda.github.io/ct-windowing
+* **window_width** (float): window width used in the visualization. See https://kevalnagda.github.io/ct-windowing
+* **scalar_range** (array integer): two numbers indicating the minimum and maximum value in the image
+* **spacing** (array float): indicates the size of the image voxels in X, Y and Z direction
+* **affine** (4x4 float array): affine matrix used to map from image to space in Nifti images (it is null in DICOM images)
+* **matrix** (dictionary): it's a dictionary with image informations. Theses are the keys:
+    * **dtype** (string): the type of the matrix image, for default it's `int16`. See https://numpy.org/doc/stable/reference/arrays.scalars.html#sized-aliases
+    * **filename** (string): filename of the image inside the project folder,
+    * **shape** (array integer): three numbers indicating the image in Z, Y and X direction.
+
+* **masks** (dictionary): it's a dictionary where the key is the mask index and value is the `plist` with the mask information
+* **measurements** (string): `plist` file that contains measures info. For default this file is name 'measurements.plist',
+* **surfaces** (dictionary): it's a dictionary where the keys is the surface index and value is the `plist` with the surface information
+* **annotations** (dictionary): currently this is not used.
+
+
+
 ## Sample
 
 ### main.plist
