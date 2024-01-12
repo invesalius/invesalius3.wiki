@@ -22,7 +22,7 @@ InVesalius 3 project file is a `tar` file or `tar.gz` if compressed with `.inv3`
 * **affine** (4x4 float array): affine matrix used to map from image to space in Nifti images (it is null in DICOM images)
 * **matrix** (dictionary): it's a dictionary with image informations. Theses are the keys:
     * **dtype** (string): the type of the matrix image, for default it's `int16`. See https://numpy.org/doc/stable/reference/arrays.scalars.html#sized-aliases
-    * **filename** (string): filename of the image inside the project folder,
+    * **filename** (string): filename of the image inside the project folder. For default it's matrix.dat
     * **shape** (array integer): three numbers indicating the image in Z, Y and X dimension.
 
 * **masks** (dictionary): it's a dictionary where the key is the mask index and value is the `plist` with the mask information
@@ -54,7 +54,7 @@ The surface `plist` file contains these informations:
 * **transparency** (float): surface transparency
 * **visible** (bool): indicates if the surface is visible
 
-
+The image and mask images are [`numpy.memmap`](https://numpy.org/doc/stable/reference/generated/numpy.memmap.html) files. The order of indexing is Z, Y, X. Masks images have the same dimension size of the image added 1. For example if the image have the dimension <128, 255, 255> (Z, Y, X) then the mask images will have <128, 256, 256>.
 
 ## Sample
 
