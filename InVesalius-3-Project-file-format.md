@@ -23,13 +23,25 @@ InVesalius 3 project file is a `tar` file or `tar.gz` if compressed with `.inv3`
 * **matrix** (dictionary): it's a dictionary with image informations. Theses are the keys:
     * **dtype** (string): the type of the matrix image, for default it's `int16`. See https://numpy.org/doc/stable/reference/arrays.scalars.html#sized-aliases
     * **filename** (string): filename of the image inside the project folder,
-    * **shape** (array integer): three numbers indicating the image in Z, Y and X direction.
+    * **shape** (array integer): three numbers indicating the image in Z, Y and X dimension.
 
 * **masks** (dictionary): it's a dictionary where the key is the mask index and value is the `plist` with the mask information
 * **measurements** (string): `plist` file that contains measures info. For default this file is name 'measurements.plist',
 * **surfaces** (dictionary): it's a dictionary where the keys is the surface index and value is the `plist` with the surface information
 * **annotations** (dictionary): currently this is not used.
 
+The masks `plist` file contains these informations:
+
+* **index** (integer): mask index inside the project
+* **name** (string): mask name
+* **colour** (array 3 floats): Mask RGB color where each value ranges from  0.0 to 1.0.
+* **edited** (bool): indicates if the mask was edited. This is needed because the surface generation from an edited to non-edited mask is different. If the mask was generated only from threshold this value is false. If other segmentation technique was used this value is true.
+* **edition_threshold_range** (array 2 integer): indicates the threshold used in edition in this mask
+* **mask_file** (string): mask image file name inside the project
+* **mask_shape** (array 3 integer): mask image sizes in Z, Y and X dimension.
+* **opacity** (float): mask opacity. For default it's 0.4
+* **threshold_range** (array 2 integer): indicates the threshold used in this mask
+* **visible** (bool): indicates if the mask is visible. Only one mask can be visible
 
 
 ## Sample
