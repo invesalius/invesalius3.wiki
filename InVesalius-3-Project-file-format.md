@@ -10,7 +10,7 @@ InVesalius 3 project file is a `tar` file or `tar.gz` if compressed with `.inv3`
 * **compress** (bool): indicates if the file was compressed or not
 * **name** (string): patient name
 * **modality** (string): image modality, can be MR or CT
-* **orientation** (integer): image orientation where:
+* **orientation** (integer): image orientation where (see https://en.wikipedia.org/wiki/Anatomical_plane):
     * AXIAL = 1
     * CORONAL = 2
     * SAGITAL = 3
