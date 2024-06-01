@@ -1,5 +1,3 @@
-# Setting Up pre-commit
-
 `pre-commit` is a framework for managing and maintaining pre-commit hooks which are scripts that run when you use `git commit`. Below are the steps to install `pre-commit` using both `pip` and `conda`, and enable it.
 
 ## Installation
